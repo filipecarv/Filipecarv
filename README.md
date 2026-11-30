@@ -35,7 +35,7 @@ Além disso, tenho forte interesse na área de cibersegurança. Gosto muito de t
 <div align="center">
 
 ![Gmail](https://img.shields.io/badge/luizfilipecarv%40gmail.com-FF0000?style=for-the-badge&logo=gmail&logoColor=white)
-<a href="https://www.instagram.com/_lipexx.zn" target="_blank"><img src="https://img.shields.io/badge/Instagram-F50087?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
+<a href="https://www.instagram.com/lipexx.zn" target="_blank"><img src="https://img.shields.io/badge/Instagram-F50087?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
 <a href="https://www.linkedin.com/in/filipe-carvalho-pereira" target="_blank"><img src="https://img.shields.io/badge/linkedin-0055FF?style=for-the-badge&logo=LinkedIn&logoColor=white" target="_blank"></a>
 
 <img align="right" src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/80728820-e06b-4f96-9c9e-9df46f0cc0a5" width="500" height="210"/><br>
