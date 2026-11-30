@@ -6,9 +6,9 @@
 
 ## 💡Sobre :
 
-Sou um profissional com o obejtivo de entrar na área de criação de jogos. Essa área para mim e bem bacana ja que curto muito jogos e desenvolver algum jogo meu seria um sonho; Tipo desenvolver mecanicas, musica, historia, mundo, personagens, isso tudo seria incrivel.
+Sou um profissional com o obejtivo de entrar na área de criação de jogos. Essa área para mim e bem bacana ja que curto muito jogos e desenvolver algum jogo meu seria um sonho; Tipo desenvolver mecânicas, música, história, mundo, personagens, isso tudo seria incrivel!
 
-Outra área que tenho vontade de entar e na de cibersegurança. E uma área que gosto bastante também , tipo cuidar da segurança de um site do banco, ajudar a identificar possiveis vunerabilidades no sistema, ajudar contra ataques hackers seria bem bacana também.
+Outra área que tenho vontade de entrar e na de cibersegurança. E uma área que gosto bastante também , tipo cuidar da segurança de um site do banco, ajudar a identificar possiveis vunerabilidades no sistema, ajudar contra ataques hackers seria bem bacana também!
 
 ---
 
